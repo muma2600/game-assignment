@@ -49,7 +49,7 @@ function playGame() {
   //scroll up when Jack goes above the middle
   if (player.y < height / 2) {
     let scroll = height / 2 -player.y;
-    pleyer.y = height / 2;
+    player.y = height / 2;
     for (let p of platforms) {
       p.y += scroll;
     }
@@ -89,7 +89,7 @@ function playGame() {
   }
   // keep adding platforms above the screen
   function generatePlatforms() {
-    while (hightestY() > -50) {
+    while (highestY() > -50) {
       let newY = highestY() - random(60 ,110);
       platforms.push(createPlatform(random(width - platformWidth), newY));
     }
