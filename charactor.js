@@ -37,13 +37,13 @@ class Player {
   }
   display() {
     noStroke();
-    fill(200, 70, 60);
-    //red shirt
+    fill(60, 100, 200);
+    //blue shirt
     rect(this.x, this.y + 20, this.w, this.h - 20, 5);
-    fill(100, 50, 100);
+    fill(235, 235, 200);
     //skin
     ellipse(this.x + this.w / 2, this.y + 12, 25, 25);
-    fill(120, 70, 30);
+    fill(240, 130, 30);
     //hat
     arc(this.x + this.w / 2, this.y + 12, 26, 26, PI, TWO_PI);
   }
