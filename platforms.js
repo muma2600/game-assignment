@@ -56,7 +56,7 @@ class CloudPlatform extends Platform {
   constructor(x, y) {
     super(x, y);
     this.col = [240, 250, 255];
-    this.speed = 2;    
+    this.speed = random(1, 3);    //each cloud has its own speed
   }
   update() {
     this.x += this.speed;
