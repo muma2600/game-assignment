@@ -23,7 +23,8 @@ class Player {
     if (this.x + this.w < 0) this.x = width;
     //gravity
     this.velocityY += this.gravity;
-    this.y += this.velocityY;
+    this.y += this.velocityY;          //Replaced 'velocity' with 'velocityY', because velocity doesn't exist on Player, if this was not fixed, Jack would disapeared.
+    
     
   }
   land(platform) {
